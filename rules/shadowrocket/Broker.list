@@ -321,6 +321,17 @@ DOMAIN-SUFFIX,schwab.com
 DOMAIN-SUFFIX,schwab.com.cn
 DOMAIN-SUFFIX,schwab.com.hk
 DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwabapi.com
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwabbank.com
+DOMAIN-SUFFIX,schwabinstitutional.com
+DOMAIN-SUFFIX,schwabmoneywise.com
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,schwabfunds.com
+DOMAIN-SUFFIX,schwabrt.com
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,tdameritrade.com
 DOMAIN-SUFFIX,snowballsecurities.com
 DOMAIN-SUFFIX,snowball-x.com
 DOMAIN-SUFFIX,snowballfinance.com
@@ -428,6 +439,7 @@ IP-CIDR,43.132.106.6/32,no-resolve
 IP-CIDR,43.132.106.8/32,no-resolve
 IP-CIDR,43.132.138.67/32,no-resolve
 IP-CIDR,1.15.158.0/24,no-resolve
+IP-CIDR,162.93.0.0/16,no-resolve
 DOMAIN-SUFFIX,futuapi.com
 DOMAIN-SUFFIX,futuin.com
 DOMAIN-SUFFIX,qtlcdn.com
@@ -466,11 +478,7 @@ DOMAIN-SUFFIX,interactivebrokers.com.sg
 DOMAIN-SUFFIX,ibkr.com.au
 DOMAIN-SUFFIX,ibkr.co.uk
 DOMAIN-SUFFIX,longbridge.cn
-DOMAIN-SUFFIX,aboutschwab.com
-DOMAIN-SUFFIX,schwabassetmanagement.com
-DOMAIN-SUFFIX,schwabcdn.com
 DOMAIN-SUFFIX,schwabplan.com
-DOMAIN-SUFFIX,thinkorswim.com
 DOMAIN-SUFFIX,schwab.com.sg
 DOMAIN-WILDCARD,time*.cloud.tencent.com
 DOMAIN-SUFFIX,my-imcloud.com
